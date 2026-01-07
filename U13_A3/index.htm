@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mobile World Station</title>
+<style>
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color:#fbfbfb;
+max-width: 900px; /* Use max-width for fluid behaviour */
+margin: 0 auto; /* A shorthand for centered margins */
+padding: 20px; /* Add padding to prevent content from touching the screen edges */
+}
+h1{
+font: Goudy Old style;
+color:#O26633;
+}
+h3{
+font: Arial;
+color:#02361C;
+}
+p{
+font: Arial;
+color:#161716;
+}
+
+a:link {color: #blue;}
+a:visited {color: #slateblue;}
+a:hover{color: #dodgerblue;}
+
+
+</style>
+</head>
+<body>
+<a href="index.htm"><img src="images/main_banner.png" alt="Mobile World Station Banner image" width="900px" height="170px">
+
+<nav>
+
+<p>
+<a href="index.htm">Homepage</a> :
+<a href="phones.htm">Phones</a> :
+<a href="accessories.htm">Accessories</a> :
+<a href="service.htm">Service</a> :
+<a href="contact.htm">Contact us</a> :
+<a href="apple.htm">Apple</a> :
+<a href="samsung.htm">Samsung</a> :
+<a href="google.htm">Google</a>
+</p>
+
+<script>
+
+//Time of day message script- by javascriptkit.com
+//Visit JavaScript Kit (http://javascriptkit.com) for script
+//Credit must stay intact for use
+
+var Digital=new Date()
+var hours=Digital.getHours()
+
+if (hours>=5&&hours<=11) //MESSAGE FOR MORNING
+document.write('<b>Good morning, and welcome to our website.</b>')
+else if (hours==12) //MESSAGE FOR NOON
+document.write('<b>Hello, it is good to see you!</b>')
+else if (hours>=13&&hours<=17) //MESSAGE FOR AFTERNOON
+document.write('<b>Good afternoon, and thanks for visiting.</b>')
+else if (hours>=18&&hours<=20) //MESSAGE FOR EVENING (6pm-8pm)
+document.write('<b>Good evening. Have you had a good day?</b>')
+else if (hours>=21&&hours<=11) //MESSAGE FOR NIGHT (9pm-11pm)
+document.write('<b>Glad to see you this time of the night.</b>')
+else //MESSAGE FOR LATE NIGHT, EARLY MORNING (12pm-4am)
+document.write('<b>Thaks for prioritising us over sleep!</b>')
+
+</script>
+<br><br>
+<a href="phones.htm"><img src="images/phone_collage_index.webp" alt="Collage of various phones" style="float: left; padding-left: 25px; padding-right: 25px;" width="250px" height="180px"></a>
+<a href="accessories.htm"><img src="images/phone_accessories_index.webp" alt="Mobile phone with accessories" style=" padding-left: 25px; padding-right: 25px;" width="250px" height="180px"></a>
+<a href="service.htm"><img src="images/phone_repair_index.jpg" alt="Mobile Phone being serviced" style="float: right; padding-left: 25px; padding-right: 25px;" width="250px" height="180px"></a>
+
+<br><br><br>
+<iframe width="400" height="280" src="https://www.youtube.com/embed/xnobktms0TM" title="Evolution of Mobile Phones 📱" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" style="float: left; padding-left: 30px;" allowfullscreen></iframe>
+<iframe width="400" height="280" src="https://www.youtube.com/embed/2coqrac5eMI" title="How To Set Up A New Samsung Phone | Samsung UK" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" style="float: right; padding-right: 30px;" allowfullscreen></iframe>
+
+<img src="images/small_banner.png" alt="Associated companies with mobile phones" width="681px" height="63px" style=" padding-left: 110px; padding-top: 50px; padding-bottom: 50px;">
+
+<a href="apple.htm"><img src="images/apple_logo.png" alt="Apple Logo" style="float: left;"  width="200px" height="200px"></a>
+<a href="samsung.htm"><img src="images/samsung_logo.png" alt="Samsung Logo" style="padding-left: 100px; padding-top: 30px; padding-bottom: 150px; padding-right: 100px;" width="300px" height="160px"></a>
+<a href="google.htm"><img src="images/google_logo.png" alt="Google Logo" style="float: right;"  width="200px" height="200px"></a>
+
+
+
+</body>
+</html>
